@@ -92,6 +92,56 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-羽",
+    "character": "羽",
+    "meaningsPt": [
+      "asa",
+      "pena"
+    ],
+    "meaningsEn": [
+      "feathers",
+      "counter for birds, rabbits"
+    ],
+    "onReadings": [
+      "ウ"
+    ],
+    "kunReadings": [
+      "は",
+      "わ",
+      "はね"
+    ],
+    "strokeCount": 6,
+    "jlpt": 2
+  },
+  {
+    "id": "km-n4-運",
+    "character": "運",
+    "meaningsPt": [
+      "transportar",
+      "carregar",
+      "sorte",
+      "destino"
+    ],
+    "meaningsEn": [
+      "carry",
+      "luck",
+      "destiny",
+      "fate",
+      "lot",
+      "transport",
+      "progress",
+      "advance"
+    ],
+    "onReadings": [
+      "ウン"
+    ],
+    "kunReadings": [
+      "はこ"
+    ],
+    "strokeCount": 12,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-雲",
     "character": "雲",
     "meaningsPt": [
@@ -133,6 +183,24 @@
     ],
     "strokeCount": 9,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-泳",
+    "character": "泳",
+    "meaningsPt": [
+      "nadar"
+    ],
+    "meaningsEn": [
+      "swim"
+    ],
+    "onReadings": [
+      "エイ"
+    ],
+    "kunReadings": [
+      "およ"
+    ],
+    "strokeCount": 8,
+    "jlpt": 3
   },
   {
     "id": "km-n4-英",
@@ -452,6 +520,25 @@
       "あつ"
     ],
     "strokeCount": 6,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-海",
+    "character": "海",
+    "meaningsPt": [
+      "mar"
+    ],
+    "meaningsEn": [
+      "sea",
+      "ocean"
+    ],
+    "onReadings": [
+      "カイ"
+    ],
+    "kunReadings": [
+      "うみ"
+    ],
+    "strokeCount": 9,
     "jlpt": 4
   },
   {
@@ -922,6 +1009,50 @@
     "jlpt": 2
   },
   {
+    "id": "km-n4-原",
+    "character": "原",
+    "meaningsPt": [
+      "campo aberto",
+      "origem"
+    ],
+    "meaningsEn": [
+      "meadow",
+      "original",
+      "primitive",
+      "field",
+      "plain",
+      "prairie",
+      "tundra",
+      "wilderness"
+    ],
+    "onReadings": [
+      "ゲン"
+    ],
+    "kunReadings": [
+      "はら"
+    ],
+    "strokeCount": 10,
+    "jlpt": 3
+  },
+  {
+    "id": "km-n4-湖",
+    "character": "湖",
+    "meaningsPt": [
+      "lago"
+    ],
+    "meaningsEn": [
+      "lake"
+    ],
+    "onReadings": [
+      "コ"
+    ],
+    "kunReadings": [
+      "みずうみ"
+    ],
+    "strokeCount": 12,
+    "jlpt": 2
+  },
+  {
     "id": "km-n4-午",
     "character": "午",
     "meaningsPt": [
@@ -1258,6 +1389,25 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-才",
+    "character": "才",
+    "meaningsPt": [
+      "talento",
+      "idade (anos)"
+    ],
+    "meaningsEn": [
+      "genius",
+      "years old",
+      "cubic shaku"
+    ],
+    "onReadings": [
+      "サイ"
+    ],
+    "kunReadings": [],
+    "strokeCount": 3,
+    "jlpt": 3
+  },
+  {
     "id": "km-n4-細",
     "character": "細",
     "meaningsPt": [
@@ -1554,6 +1704,28 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-自",
+    "character": "自",
+    "meaningsPt": [
+      "si mesmo",
+      "por conta própria"
+    ],
+    "meaningsEn": [
+      "oneself"
+    ],
+    "onReadings": [
+      "ジ",
+      "シ"
+    ],
+    "kunReadings": [
+      "みずか",
+      "おの",
+      "おの"
+    ],
+    "strokeCount": 6,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-写",
     "character": "写",
     "meaningsPt": [
@@ -1741,6 +1913,28 @@
       "お",
       "つい",
       "つい"
+    ],
+    "strokeCount": 11,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-習",
+    "character": "習",
+    "meaningsPt": [
+      "aprender",
+      "praticar",
+      "hábito"
+    ],
+    "meaningsEn": [
+      "learn"
+    ],
+    "onReadings": [
+      "シュウ",
+      "ジュ"
+    ],
+    "kunReadings": [
+      "なら",
+      "なら"
     ],
     "strokeCount": 11,
     "jlpt": 4
@@ -2330,6 +2524,33 @@
     "jlpt": 5
   },
   {
+    "id": "km-n4-然",
+    "character": "然",
+    "meaningsPt": [
+      "natural",
+      "desse jeito"
+    ],
+    "meaningsEn": [
+      "sort of thing",
+      "so",
+      "if so",
+      "in that case",
+      "well"
+    ],
+    "onReadings": [
+      "ゼン",
+      "ネン"
+    ],
+    "kunReadings": [
+      "しか",
+      "しか",
+      "しか",
+      "さ"
+    ],
+    "strokeCount": 12,
+    "jlpt": 3
+  },
+  {
     "id": "km-n4-早",
     "character": "早",
     "meaningsPt": [
@@ -2353,6 +2574,51 @@
       "さ-"
     ],
     "strokeCount": 6,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-草",
+    "character": "草",
+    "meaningsPt": [
+      "grama",
+      "capim",
+      "erva"
+    ],
+    "meaningsEn": [
+      "grass",
+      "weeds",
+      "herbs",
+      "pasture",
+      "write",
+      "draft"
+    ],
+    "onReadings": [
+      "ソウ"
+    ],
+    "kunReadings": [
+      "くさ",
+      "くさ-",
+      "-ぐさ"
+    ],
+    "strokeCount": 9,
+    "jlpt": 3
+  },
+  {
+    "id": "km-n4-走",
+    "character": "走",
+    "meaningsPt": [
+      "correr"
+    ],
+    "meaningsEn": [
+      "run"
+    ],
+    "onReadings": [
+      "ソウ"
+    ],
+    "kunReadings": [
+      "はし"
+    ],
+    "strokeCount": 7,
     "jlpt": 4
   },
   {
@@ -2525,6 +2791,25 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-谷",
+    "character": "谷",
+    "meaningsPt": [
+      "vale"
+    ],
+    "meaningsEn": [
+      "valley"
+    ],
+    "onReadings": [
+      "コク"
+    ],
+    "kunReadings": [
+      "たに",
+      "きわ"
+    ],
+    "strokeCount": 7,
+    "jlpt": 2
+  },
+  {
     "id": "km-n4-短",
     "character": "短",
     "meaningsPt": [
@@ -2585,6 +2870,28 @@
     "kunReadings": [],
     "strokeCount": 6,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-池",
+    "character": "池",
+    "meaningsPt": [
+      "lago",
+      "lagoa"
+    ],
+    "meaningsEn": [
+      "pond",
+      "cistern",
+      "pool",
+      "reservoir"
+    ],
+    "onReadings": [
+      "チ"
+    ],
+    "kunReadings": [
+      "いけ"
+    ],
+    "strokeCount": 6,
+    "jlpt": 2
   },
   {
     "id": "km-n4-遅",
@@ -2677,6 +2984,26 @@
       "あさ"
     ],
     "strokeCount": 12,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-鳥",
+    "character": "鳥",
+    "meaningsPt": [
+      "pássaro",
+      "ave"
+    ],
+    "meaningsEn": [
+      "bird",
+      "chicken"
+    ],
+    "onReadings": [
+      "チョウ"
+    ],
+    "kunReadings": [
+      "とり"
+    ],
+    "strokeCount": 11,
     "jlpt": 4
   },
   {
@@ -2902,6 +3229,31 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-動",
+    "character": "動",
+    "meaningsPt": [
+      "mover",
+      "mexer"
+    ],
+    "meaningsEn": [
+      "move",
+      "motion",
+      "change",
+      "confusion",
+      "shift",
+      "shake"
+    ],
+    "onReadings": [
+      "ドウ"
+    ],
+    "kunReadings": [
+      "うご",
+      "うご"
+    ],
+    "strokeCount": 11,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-道",
     "character": "道",
     "meaningsPt": [
@@ -2943,6 +3295,26 @@
     "kunReadings": [],
     "strokeCount": 10,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-馬",
+    "character": "馬",
+    "meaningsPt": [
+      "cavalo"
+    ],
+    "meaningsEn": [
+      "horse"
+    ],
+    "onReadings": [
+      "バ"
+    ],
+    "kunReadings": [
+      "うま",
+      "うま-",
+      "ま"
+    ],
+    "strokeCount": 10,
+    "jlpt": 3
   },
   {
     "id": "km-n4-売",
@@ -3302,6 +3674,30 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-辺",
+    "character": "辺",
+    "meaningsPt": [
+      "arredores",
+      "beira"
+    ],
+    "meaningsEn": [
+      "environs",
+      "boundary",
+      "border",
+      "vicinity"
+    ],
+    "onReadings": [
+      "ヘン"
+    ],
+    "kunReadings": [
+      "あた",
+      "ほと",
+      "-べ"
+    ],
+    "strokeCount": 5,
+    "jlpt": 2
+  },
+  {
     "id": "km-n4-便",
     "character": "便",
     "meaningsPt": [
@@ -3325,6 +3721,29 @@
     ],
     "strokeCount": 9,
     "jlpt": 3
+  },
+  {
+    "id": "km-n4-歩",
+    "character": "歩",
+    "meaningsPt": [
+      "caminhar",
+      "andar"
+    ],
+    "meaningsEn": [
+      "walk",
+      "counter for steps"
+    ],
+    "onReadings": [
+      "ホ",
+      "ブ",
+      "フ"
+    ],
+    "kunReadings": [
+      "ある",
+      "あゆ"
+    ],
+    "strokeCount": 8,
+    "jlpt": 4
   },
   {
     "id": "km-n4-妹",
@@ -3387,6 +3806,34 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-鳴",
+    "character": "鳴",
+    "meaningsPt": [
+      "cantar (animal)",
+      "tocar",
+      "soar"
+    ],
+    "meaningsEn": [
+      "chirp",
+      "cry",
+      "bark",
+      "sound",
+      "ring",
+      "echo",
+      "honk"
+    ],
+    "onReadings": [
+      "メイ"
+    ],
+    "kunReadings": [
+      "な",
+      "な",
+      "な"
+    ],
+    "strokeCount": 14,
+    "jlpt": 3
+  },
+  {
     "id": "km-n4-毛",
     "character": "毛",
     "meaningsPt": [
@@ -3426,6 +3873,31 @@
       "よる"
     ],
     "strokeCount": 8,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-野",
+    "character": "野",
+    "meaningsPt": [
+      "campo",
+      "planície",
+      "selvagem"
+    ],
+    "meaningsEn": [
+      "plains",
+      "field",
+      "rustic",
+      "civilian life"
+    ],
+    "onReadings": [
+      "ヤ",
+      "ショ"
+    ],
+    "kunReadings": [
+      "の",
+      "の-"
+    ],
+    "strokeCount": 11,
     "jlpt": 4
   },
   {
@@ -3585,6 +4057,27 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-里",
+    "character": "里",
+    "meaningsPt": [
+      "aldeia",
+      "terra natal"
+    ],
+    "meaningsEn": [
+      "ri",
+      "village",
+      "parent's home",
+      "league"
+    ],
+    "onReadings": [
+      "リ"
+    ],
+    "kunReadings": [
+      "さと"
+    ],
+    "strokeCount": 7
+  },
+  {
     "id": "km-n4-旅",
     "character": "旅",
     "meaningsPt": [
@@ -3621,5 +4114,49 @@
     "kunReadings": [],
     "strokeCount": 10,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-緑",
+    "character": "緑",
+    "meaningsPt": [
+      "verde"
+    ],
+    "meaningsEn": [
+      "green"
+    ],
+    "onReadings": [
+      "リョク",
+      "ロク"
+    ],
+    "kunReadings": [
+      "みどり"
+    ],
+    "strokeCount": 14,
+    "jlpt": 2
+  },
+  {
+    "id": "km-n4-練",
+    "character": "練",
+    "meaningsPt": [
+      "treinar",
+      "aperfeiçoar"
+    ],
+    "meaningsEn": [
+      "practice",
+      "gloss",
+      "train",
+      "drill",
+      "polish",
+      "refine"
+    ],
+    "onReadings": [
+      "レン"
+    ],
+    "kunReadings": [
+      "ね",
+      "ね"
+    ],
+    "strokeCount": 14,
+    "jlpt": 2
   }
 ]

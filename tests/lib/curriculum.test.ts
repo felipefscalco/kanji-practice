@@ -57,4 +57,18 @@ describe("curriculum", () => {
     expect(lesson73?.map((s) => s.titlePt)).toEqual(["旅 · 持", "世 · 界", "写 · 真", "船"]);
     expect(resolveKanjiIds(["ch-07-s08"])).toEqual(["km-n4-暑", "km-n4-寒"]);
   });
+
+  it("includes chapter 9 lessons 9-1 うんどう, 9-2 リゾート and 9-3 いなか", () => {
+    const ch = getChapters().find((c) => c.id === "ch-09");
+    expect(ch?.titleJa).toBe("夏休み");
+    const lesson91 = ch?.sections.filter((s) => s.titleJa === "9-1 うんどう");
+    expect(lesson91?.map((s) => s.titlePt)).toEqual(["運 · 動", "練 · 習", "走 · 歩", "泳 · 才"]);
+    expect(resolveKanjiIds(["ch-09-s04"])).toEqual(["km-n4-泳", "km-n4-才"]);
+    const lesson92 = ch?.sections.filter((s) => s.titleJa === "9-2 リゾート");
+    expect(lesson92?.map((s) => s.titlePt)).toEqual(["自 · 然", "草 · 原", "湖 · 谷", "海 · 辺"]);
+    expect(ch?.sections.map((s) => s.id).slice(3, 6)).toEqual(["ch-09-s04", "ch-09-s05", "ch-09-s06"]);
+    const lesson93 = ch?.sections.filter((s) => s.titleJa === "9-3 いなか");
+    expect(lesson93?.map((s) => s.titlePt)).toEqual(["里 · 野", "緑 · 池", "鳥 · 羽", "馬 · 鳴"]);
+    expect(resolveKanjiIds(["ch-09-s12"])).toEqual(["km-n4-馬", "km-n4-鳴"]);
+  });
 });

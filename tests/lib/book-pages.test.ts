@@ -50,6 +50,20 @@ describe("book pages", () => {
     expect(getReviewPagesForSection("ch-07-s12")[0]?.bookPage).toBe(171);
   });
 
+  it("maps chapter 9 kanji to book scans", () => {
+    expect(getBookPageImageUrl("運")).toBe("/kanji-master-n4/ch09/page-02.jpeg");
+    expect(getBookPageForKanji("習")?.bookPage).toBe(200);
+    expect(getBookPageForKanji("歩")?.bookPage).toBe(201);
+    expect(getBookPageForKanji("才")?.bookPage).toBe(202);
+    expect(getReviewPagesForSection("ch-09-s04")[0]?.bookPage).toBe(203);
+    expect(getBookPageImageUrl("自")).toBe("/kanji-master-n4/ch09/page-08.jpeg");
+    expect(getBookPageForKanji("辺")?.bookPage).toBe(208);
+    expect(getReviewPagesForSection("ch-09-s08")[0]?.bookPage).toBe(209);
+    expect(getBookPageImageUrl("里")).toBe("/kanji-master-n4/ch09/page-14.jpeg");
+    expect(getBookPageForKanji("鳴")?.bookPage).toBe(214);
+    expect(getReviewPagesForSection("ch-09-s12")[0]?.bookPage).toBe(215);
+  });
+
   it("maps fukushuu scan to any section in the same book lesson", () => {
     const review = getReviewPagesForSection("ch-05-s12")[0];
     expect(review?.kind).toBe("review");

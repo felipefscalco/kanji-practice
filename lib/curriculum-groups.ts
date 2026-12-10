@@ -29,6 +29,9 @@ const LESSON_TITLE_PT: Record<string, string> = {
   "7-1 きせつ": "Estações do ano",
   "7-2 てんき": "Tempo (clima)",
   "7-3 りょこう": "Viagem",
+  "9-1 うんどう": "Exercício físico",
+  "9-2 リゾート": "Resort",
+  "9-3 いなか": "Interior (campo)",
 };
 
 export interface BookLesson {

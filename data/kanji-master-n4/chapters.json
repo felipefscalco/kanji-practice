@@ -542,6 +542,86 @@
           "kanjiIds": ["km-n4-船"]
         }
       ]
+    },
+    {
+      "id": "ch-09",
+      "number": 9,
+      "titleJa": "夏休み",
+      "titlePt": "Capítulo 9 (livro: 夏休み)",
+      "sections": [
+        {
+          "id": "ch-09-s01",
+          "titleJa": "9-1 うんどう",
+          "titlePt": "運 · 動",
+          "kanjiIds": ["km-n4-運", "km-n4-動"]
+        },
+        {
+          "id": "ch-09-s02",
+          "titleJa": "9-1 うんどう",
+          "titlePt": "練 · 習",
+          "kanjiIds": ["km-n4-練", "km-n4-習"]
+        },
+        {
+          "id": "ch-09-s03",
+          "titleJa": "9-1 うんどう",
+          "titlePt": "走 · 歩",
+          "kanjiIds": ["km-n4-走", "km-n4-歩"]
+        },
+        {
+          "id": "ch-09-s04",
+          "titleJa": "9-1 うんどう",
+          "titlePt": "泳 · 才",
+          "kanjiIds": ["km-n4-泳", "km-n4-才"]
+        },
+        {
+          "id": "ch-09-s05",
+          "titleJa": "9-2 リゾート",
+          "titlePt": "自 · 然",
+          "kanjiIds": ["km-n4-自", "km-n4-然"]
+        },
+        {
+          "id": "ch-09-s06",
+          "titleJa": "9-2 リゾート",
+          "titlePt": "草 · 原",
+          "kanjiIds": ["km-n4-草", "km-n4-原"]
+        },
+        {
+          "id": "ch-09-s07",
+          "titleJa": "9-2 リゾート",
+          "titlePt": "湖 · 谷",
+          "kanjiIds": ["km-n4-湖", "km-n4-谷"]
+        },
+        {
+          "id": "ch-09-s08",
+          "titleJa": "9-2 リゾート",
+          "titlePt": "海 · 辺",
+          "kanjiIds": ["km-n4-海", "km-n4-辺"]
+        },
+        {
+          "id": "ch-09-s09",
+          "titleJa": "9-3 いなか",
+          "titlePt": "里 · 野",
+          "kanjiIds": ["km-n4-里", "km-n4-野"]
+        },
+        {
+          "id": "ch-09-s10",
+          "titleJa": "9-3 いなか",
+          "titlePt": "緑 · 池",
+          "kanjiIds": ["km-n4-緑", "km-n4-池"]
+        },
+        {
+          "id": "ch-09-s11",
+          "titleJa": "9-3 いなか",
+          "titlePt": "鳥 · 羽",
+          "kanjiIds": ["km-n4-鳥", "km-n4-羽"]
+        },
+        {
+          "id": "ch-09-s12",
+          "titleJa": "9-3 いなか",
+          "titlePt": "馬 · 鳴",
+          "kanjiIds": ["km-n4-馬", "km-n4-鳴"]
+        }
+      ]
     }
   ]
 }

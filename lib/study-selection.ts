@@ -76,6 +76,18 @@ export function defaultSectionIds(): string[] {
     "ch-07-s10",
     "ch-07-s11",
     "ch-07-s12",
+    "ch-09-s01",
+    "ch-09-s02",
+    "ch-09-s03",
+    "ch-09-s04",
+    "ch-09-s05",
+    "ch-09-s06",
+    "ch-09-s07",
+    "ch-09-s08",
+    "ch-09-s09",
+    "ch-09-s10",
+    "ch-09-s11",
+    "ch-09-s12",
   ];
 }
 

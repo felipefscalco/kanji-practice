@@ -1,0 +1,167 @@
+{
+  "chapterId": "ch-09",
+  "pages": [
+    {
+      "id": "ch09-p01",
+      "file": "/kanji-master-n4/ch09/page-01.jpeg",
+      "bookPage": 198,
+      "sectionId": "ch-09-s01",
+      "titleJa": "9章-1 運動",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch09-p02",
+      "file": "/kanji-master-n4/ch09/page-02.jpeg",
+      "bookPage": 199,
+      "sectionId": "ch-09-s01",
+      "titleJa": "9章-1 運動",
+      "kind": "lesson",
+      "kanji": ["運", "動"]
+    },
+    {
+      "id": "ch09-p03",
+      "file": "/kanji-master-n4/ch09/page-03.jpeg",
+      "bookPage": 200,
+      "sectionId": "ch-09-s02",
+      "titleJa": "9章-1 運動",
+      "kind": "lesson",
+      "kanji": ["練", "習"]
+    },
+    {
+      "id": "ch09-p04",
+      "file": "/kanji-master-n4/ch09/page-04.jpeg",
+      "bookPage": 201,
+      "sectionId": "ch-09-s03",
+      "titleJa": "9章-1 運動",
+      "kind": "lesson",
+      "kanji": ["走", "歩"]
+    },
+    {
+      "id": "ch09-p05",
+      "file": "/kanji-master-n4/ch09/page-05.jpeg",
+      "bookPage": 202,
+      "sectionId": "ch-09-s04",
+      "titleJa": "9章-1 運動",
+      "kind": "lesson",
+      "kanji": ["泳", "才"]
+    },
+    {
+      "id": "ch09-p06",
+      "file": "/kanji-master-n4/ch09/page-06.jpeg",
+      "bookPage": 203,
+      "sectionId": "ch-09-s01",
+      "titleJa": "ふくしゅう 9-1",
+      "kind": "review",
+      "kanji": []
+    },
+    {
+      "id": "ch09-p07",
+      "file": "/kanji-master-n4/ch09/page-07.jpeg",
+      "bookPage": 204,
+      "sectionId": "ch-09-s05",
+      "titleJa": "9章-2 リゾート",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch09-p08",
+      "file": "/kanji-master-n4/ch09/page-08.jpeg",
+      "bookPage": 205,
+      "sectionId": "ch-09-s05",
+      "titleJa": "9章-2 リゾート",
+      "kind": "lesson",
+      "kanji": ["自", "然"]
+    },
+    {
+      "id": "ch09-p09",
+      "file": "/kanji-master-n4/ch09/page-09.jpeg",
+      "bookPage": 206,
+      "sectionId": "ch-09-s06",
+      "titleJa": "9章-2 リゾート",
+      "kind": "lesson",
+      "kanji": ["草", "原"]
+    },
+    {
+      "id": "ch09-p10",
+      "file": "/kanji-master-n4/ch09/page-10.jpeg",
+      "bookPage": 207,
+      "sectionId": "ch-09-s07",
+      "titleJa": "9章-2 リゾート",
+      "kind": "lesson",
+      "kanji": ["湖", "谷"]
+    },
+    {
+      "id": "ch09-p11",
+      "file": "/kanji-master-n4/ch09/page-11.jpeg",
+      "bookPage": 208,
+      "sectionId": "ch-09-s08",
+      "titleJa": "9章-2 リゾート",
+      "kind": "lesson",
+      "kanji": ["海", "辺"]
+    },
+    {
+      "id": "ch09-p12",
+      "file": "/kanji-master-n4/ch09/page-12.jpeg",
+      "bookPage": 209,
+      "sectionId": "ch-09-s05",
+      "titleJa": "ふくしゅう 9-2",
+      "kind": "review",
+      "kanji": []
+    },
+    {
+      "id": "ch09-p13",
+      "file": "/kanji-master-n4/ch09/page-13.jpeg",
+      "bookPage": 210,
+      "sectionId": "ch-09-s09",
+      "titleJa": "9章-3 いなか",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch09-p14",
+      "file": "/kanji-master-n4/ch09/page-14.jpeg",
+      "bookPage": 211,
+      "sectionId": "ch-09-s09",
+      "titleJa": "9章-3 いなか",
+      "kind": "lesson",
+      "kanji": ["里", "野"]
+    },
+    {
+      "id": "ch09-p15",
+      "file": "/kanji-master-n4/ch09/page-15.jpeg",
+      "bookPage": 212,
+      "sectionId": "ch-09-s10",
+      "titleJa": "9章-3 いなか",
+      "kind": "lesson",
+      "kanji": ["緑", "池"]
+    },
+    {
+      "id": "ch09-p16",
+      "file": "/kanji-master-n4/ch09/page-16.jpeg",
+      "bookPage": 213,
+      "sectionId": "ch-09-s11",
+      "titleJa": "9章-3 いなか",
+      "kind": "lesson",
+      "kanji": ["鳥", "羽"]
+    },
+    {
+      "id": "ch09-p17",
+      "file": "/kanji-master-n4/ch09/page-17.jpeg",
+      "bookPage": 214,
+      "sectionId": "ch-09-s12",
+      "titleJa": "9章-3 いなか",
+      "kind": "lesson",
+      "kanji": ["馬", "鳴"]
+    },
+    {
+      "id": "ch09-p18",
+      "file": "/kanji-master-n4/ch09/page-18.jpeg",
+      "bookPage": 215,
+      "sectionId": "ch-09-s09",
+      "titleJa": "ふくしゅう 9-3",
+      "kind": "review",
+      "kanji": []
+    }
+  ]
+}

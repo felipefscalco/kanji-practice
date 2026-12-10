@@ -83,7 +83,8 @@ describe("vocabulary data", () => {
 
   it("leaves out words that show none of their section's kanji (自分 → じ分 in 特·思)", () => {
     const everything = getVocabularyForKanjiIds(getAllKanjiIds());
-    expect(everything.some((v) => v.fullExpression === "自分")).toBe(false);
+    expect(everything.some((v) => v.id === "v-ch04-jibun")).toBe(false);
+    expect(everything.some((v) => v.id === "v-ch09-jibun")).toBe(true);
     for (const v of everything) {
       const own = getSectionById(v.sectionId)!.kanjiIds;
       expect(v.kanjiIds.some((id) => own.includes(id)), v.id).toBe(true);
