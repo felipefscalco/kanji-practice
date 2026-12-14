@@ -58,6 +58,20 @@ describe("curriculum", () => {
     expect(resolveKanjiIds(["ch-07-s08"])).toEqual(["km-n4-暑", "km-n4-寒"]);
   });
 
+  it("includes chapter 8 lessons 8-1 べんきょう, 8-2 テスト and 8-3 としょかん, ordered before chapter 9", () => {
+    const chapters = getChapters();
+    const ch = chapters.find((c) => c.id === "ch-08");
+    expect(ch?.titleJa).toBe("学校");
+    const lesson81 = ch?.sections.filter((s) => s.titleJa === "8-1 べんきょう");
+    expect(lesson81?.map((s) => s.titlePt)).toEqual(["勉 · 漢", "宿 · 題", "質 · 問", "教 · 室"]);
+    const lesson82 = ch?.sections.filter((s) => s.titleJa === "8-2 テスト");
+    expect(lesson82?.map((s) => s.titlePt)).toEqual(["試 · 験", "答 · 考", "正 · 丸", "不 · 同"]);
+    const lesson83 = ch?.sections.filter((s) => s.titleJa === "8-3 としょかん");
+    expect(lesson83?.map((s) => s.titlePt)).toEqual(["貸 · 借", "返 · 冊", "歴 · 史", "図"]);
+    expect(chapters.findIndex((c) => c.id === "ch-08")).toBe(chapters.findIndex((c) => c.id === "ch-09") - 1);
+    expect(resolveKanjiIds(["ch-08-s04"])).toEqual(["km-n4-教", "km-n4-室"]);
+  });
+
   it("includes chapter 9 lessons 9-1 うんどう, 9-2 リゾート and 9-3 いなか", () => {
     const ch = getChapters().find((c) => c.id === "ch-09");
     expect(ch?.titleJa).toBe("夏休み");

@@ -50,6 +50,19 @@ describe("book pages", () => {
     expect(getReviewPagesForSection("ch-07-s12")[0]?.bookPage).toBe(171);
   });
 
+  it("maps chapter 8 kanji to book scans", () => {
+    expect(getBookPageImageUrl("勉")).toBe("/kanji-master-n4/ch08/page-02.jpeg");
+    expect(getBookPageForKanji("題")?.bookPage).toBe(178);
+    expect(getBookPageForKanji("室")?.bookPage).toBe(180);
+    expect(getReviewPagesForSection("ch-08-s04")[0]?.bookPage).toBe(181);
+    expect(getBookPageImageUrl("試")).toBe("/kanji-master-n4/ch08/page-08.jpeg");
+    expect(getBookPageForKanji("同")?.bookPage).toBe(186);
+    expect(getReviewPagesForSection("ch-08-s08")[0]?.bookPage).toBe(187);
+    expect(getBookPageImageUrl("貸")).toBe("/kanji-master-n4/ch08/page-14.jpeg");
+    expect(getBookPageForKanji("図")?.bookPage).toBe(192);
+    expect(getReviewPagesForSection("ch-08-s12")[0]?.bookPage).toBe(193);
+  });
+
   it("maps chapter 9 kanji to book scans", () => {
     expect(getBookPageImageUrl("運")).toBe("/kanji-master-n4/ch09/page-02.jpeg");
     expect(getBookPageForKanji("習")?.bookPage).toBe(200);

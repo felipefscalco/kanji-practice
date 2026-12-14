@@ -630,6 +630,24 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-漢",
+    "character": "漢",
+    "meaningsPt": [
+      "China (dinastia Han)",
+      "chinês"
+    ],
+    "meaningsEn": [
+      "Sino-",
+      "China"
+    ],
+    "onReadings": [
+      "カン"
+    ],
+    "kunReadings": [],
+    "strokeCount": 13,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-館",
     "character": "館",
     "meaningsPt": [
@@ -651,6 +669,36 @@
     ],
     "strokeCount": 16,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-丸",
+    "character": "丸",
+    "meaningsPt": [
+      "redondo",
+      "círculo"
+    ],
+    "meaningsEn": [
+      "round",
+      "full (month)",
+      "perfection",
+      "-ship",
+      "pills",
+      "make round",
+      "roll up",
+      "curl up",
+      "seduce",
+      "explain away"
+    ],
+    "onReadings": [
+      "ガン"
+    ],
+    "kunReadings": [
+      "まる",
+      "まる",
+      "まる"
+    ],
+    "strokeCount": 3,
+    "jlpt": 2
   },
   {
     "id": "km-n4-客",
@@ -784,6 +832,28 @@
       "つよ",
       "し",
       "こわ"
+    ],
+    "strokeCount": 11,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-教",
+    "character": "教",
+    "meaningsPt": [
+      "ensinar",
+      "ensino"
+    ],
+    "meaningsEn": [
+      "teach",
+      "faith",
+      "doctrine"
+    ],
+    "onReadings": [
+      "キョウ"
+    ],
+    "kunReadings": [
+      "おし",
+      "おそ"
     ],
     "strokeCount": 11,
     "jlpt": 4
@@ -1007,6 +1077,31 @@
     ],
     "strokeCount": 9,
     "jlpt": 2
+  },
+  {
+    "id": "km-n4-験",
+    "character": "験",
+    "meaningsPt": [
+      "teste",
+      "verificar"
+    ],
+    "meaningsEn": [
+      "verification",
+      "effect",
+      "testing"
+    ],
+    "onReadings": [
+      "ケン",
+      "ゲン"
+    ],
+    "kunReadings": [
+      "あかし",
+      "しるし",
+      "ため",
+      "ためし"
+    ],
+    "strokeCount": 18,
+    "jlpt": 4
   },
   {
     "id": "km-n4-原",
@@ -1246,6 +1341,27 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-考",
+    "character": "考",
+    "meaningsPt": [
+      "pensar",
+      "ideia"
+    ],
+    "meaningsEn": [
+      "consider",
+      "think over"
+    ],
+    "onReadings": [
+      "コウ"
+    ],
+    "kunReadings": [
+      "かんが",
+      "かんが"
+    ],
+    "strokeCount": 6,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-降",
     "character": "降",
     "meaningsPt": [
@@ -1462,6 +1578,27 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-冊",
+    "character": "冊",
+    "meaningsPt": [
+      "contador de livros e cadernos"
+    ],
+    "meaningsEn": [
+      "tome",
+      "counter for books",
+      "volume"
+    ],
+    "onReadings": [
+      "サツ",
+      "サク"
+    ],
+    "kunReadings": [
+      "ふみ"
+    ],
+    "strokeCount": 5,
+    "jlpt": 2
+  },
+  {
     "id": "km-n4-皿",
     "character": "皿",
     "meaningsPt": [
@@ -1507,6 +1644,24 @@
     ],
     "strokeCount": 8,
     "jlpt": 4
+  },
+  {
+    "id": "km-n4-史",
+    "character": "史",
+    "meaningsPt": [
+      "história",
+      "crônica"
+    ],
+    "meaningsEn": [
+      "history",
+      "chronicle"
+    ],
+    "onReadings": [
+      "シ"
+    ],
+    "kunReadings": [],
+    "strokeCount": 5,
+    "jlpt": 2
   },
   {
     "id": "km-n4-始",
@@ -1681,6 +1836,30 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-試",
+    "character": "試",
+    "meaningsPt": [
+      "tentar",
+      "testar"
+    ],
+    "meaningsEn": [
+      "test",
+      "try",
+      "attempt",
+      "experiment",
+      "ordeal"
+    ],
+    "onReadings": [
+      "シ"
+    ],
+    "kunReadings": [
+      "こころ",
+      "ため"
+    ],
+    "strokeCount": 13,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-持",
     "character": "持",
     "meaningsPt": [
@@ -1723,6 +1902,57 @@
       "おの"
     ],
     "strokeCount": 6,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-室",
+    "character": "室",
+    "meaningsPt": [
+      "sala",
+      "cômodo"
+    ],
+    "meaningsEn": [
+      "room",
+      "apartment",
+      "chamber",
+      "greenhouse",
+      "cellar"
+    ],
+    "onReadings": [
+      "シツ"
+    ],
+    "kunReadings": [
+      "むろ"
+    ],
+    "strokeCount": 9,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-質",
+    "character": "質",
+    "meaningsPt": [
+      "qualidade",
+      "natureza",
+      "pergunta"
+    ],
+    "meaningsEn": [
+      "substance",
+      "quality",
+      "matter",
+      "temperament"
+    ],
+    "onReadings": [
+      "シツ",
+      "シチ",
+      "チ"
+    ],
+    "kunReadings": [
+      "たち",
+      "ただ",
+      "もと",
+      "わりふ"
+    ],
+    "strokeCount": 15,
     "jlpt": 4
   },
   {
@@ -1771,6 +2001,25 @@
       "やしろ"
     ],
     "strokeCount": 7,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-借",
+    "character": "借",
+    "meaningsPt": [
+      "pegar emprestado"
+    ],
+    "meaningsEn": [
+      "borrow",
+      "rent"
+    ],
+    "onReadings": [
+      "シャク"
+    ],
+    "kunReadings": [
+      "か"
+    ],
+    "strokeCount": 10,
     "jlpt": 4
   },
   {
@@ -2039,6 +2288,35 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-宿",
+    "character": "宿",
+    "meaningsPt": [
+      "hospedaria",
+      "pousada",
+      "hospedar-se"
+    ],
+    "meaningsEn": [
+      "inn",
+      "lodging",
+      "relay station",
+      "dwell",
+      "lodge",
+      "be pregnant",
+      "home",
+      "dwelling"
+    ],
+    "onReadings": [
+      "シュク"
+    ],
+    "kunReadings": [
+      "やど",
+      "やど",
+      "やど"
+    ],
+    "strokeCount": 11,
+    "jlpt": 3
+  },
+  {
     "id": "km-n4-春",
     "character": "春",
     "meaningsPt": [
@@ -2243,6 +2521,33 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-図",
+    "character": "図",
+    "meaningsPt": [
+      "desenho",
+      "mapa",
+      "diagrama",
+      "ilustração"
+    ],
+    "meaningsEn": [
+      "map",
+      "drawing",
+      "plan",
+      "extraordinary",
+      "audacious"
+    ],
+    "onReadings": [
+      "ズ",
+      "ト"
+    ],
+    "kunReadings": [
+      "え",
+      "はか"
+    ],
+    "strokeCount": 7,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-数",
     "character": "数",
     "meaningsPt": [
@@ -2343,6 +2648,33 @@
     ],
     "strokeCount": 12,
     "jlpt": 3
+  },
+  {
+    "id": "km-n4-正",
+    "character": "正",
+    "meaningsPt": [
+      "correto",
+      "justo",
+      "principal"
+    ],
+    "meaningsEn": [
+      "correct",
+      "justice",
+      "righteous",
+      "10**40"
+    ],
+    "onReadings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunReadings": [
+      "ただ",
+      "ただ",
+      "まさ",
+      "まさ"
+    ],
+    "strokeCount": 5,
+    "jlpt": 4
   },
   {
     "id": "km-n4-声",
@@ -2746,6 +3078,26 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-貸",
+    "character": "貸",
+    "meaningsPt": [
+      "emprestar"
+    ],
+    "meaningsEn": [
+      "lend"
+    ],
+    "onReadings": [
+      "タイ"
+    ],
+    "kunReadings": [
+      "か",
+      "か",
+      "かし-"
+    ],
+    "strokeCount": 12,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-台",
     "character": "台",
     "meaningsPt": [
@@ -2767,6 +3119,25 @@
       "つかさ"
     ],
     "strokeCount": 5,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-題",
+    "character": "題",
+    "meaningsPt": [
+      "tema",
+      "título",
+      "questão"
+    ],
+    "meaningsEn": [
+      "topic",
+      "subject"
+    ],
+    "onReadings": [
+      "ダイ"
+    ],
+    "kunReadings": [],
+    "strokeCount": 18,
     "jlpt": 4
   },
   {
@@ -3210,6 +3581,27 @@
     "jlpt": 3
   },
   {
+    "id": "km-n4-答",
+    "character": "答",
+    "meaningsPt": [
+      "resposta",
+      "responder"
+    ],
+    "meaningsEn": [
+      "solution",
+      "answer"
+    ],
+    "onReadings": [
+      "トウ"
+    ],
+    "kunReadings": [
+      "こた",
+      "こた"
+    ],
+    "strokeCount": 12,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-働",
     "character": "働",
     "meaningsPt": [
@@ -3251,6 +3643,27 @@
       "うご"
     ],
     "strokeCount": 11,
+    "jlpt": 4
+  },
+  {
+    "id": "km-n4-同",
+    "character": "同",
+    "meaningsPt": [
+      "mesmo",
+      "igual"
+    ],
+    "meaningsEn": [
+      "same",
+      "agree",
+      "equal"
+    ],
+    "onReadings": [
+      "ドウ"
+    ],
+    "kunReadings": [
+      "おな"
+    ],
+    "strokeCount": 6,
     "jlpt": 4
   },
   {
@@ -3511,6 +3924,28 @@
     "jlpt": 4
   },
   {
+    "id": "km-n4-不",
+    "character": "不",
+    "meaningsPt": [
+      "não",
+      "in-/des- (negação)"
+    ],
+    "meaningsEn": [
+      "negative",
+      "non-",
+      "bad",
+      "ugly",
+      "clumsy"
+    ],
+    "onReadings": [
+      "フ",
+      "ブ"
+    ],
+    "kunReadings": [],
+    "strokeCount": 4,
+    "jlpt": 4
+  },
+  {
     "id": "km-n4-夫",
     "character": "夫",
     "meaningsPt": [
@@ -3698,6 +4133,31 @@
     "jlpt": 2
   },
   {
+    "id": "km-n4-返",
+    "character": "返",
+    "meaningsPt": [
+      "devolver",
+      "voltar"
+    ],
+    "meaningsEn": [
+      "return",
+      "answer",
+      "fade",
+      "repay"
+    ],
+    "onReadings": [
+      "ヘン"
+    ],
+    "kunReadings": [
+      "かえ",
+      "-かえ",
+      "かえ",
+      "-かえ"
+    ],
+    "strokeCount": 7,
+    "jlpt": 3
+  },
+  {
     "id": "km-n4-便",
     "character": "便",
     "meaningsPt": [
@@ -3721,6 +4181,30 @@
     ],
     "strokeCount": 9,
     "jlpt": 3
+  },
+  {
+    "id": "km-n4-勉",
+    "character": "勉",
+    "meaningsPt": [
+      "esforçar-se",
+      "estudo"
+    ],
+    "meaningsEn": [
+      "exertion",
+      "endeavour",
+      "encourage",
+      "strive",
+      "make effort",
+      "diligent"
+    ],
+    "onReadings": [
+      "ベン"
+    ],
+    "kunReadings": [
+      "つと"
+    ],
+    "strokeCount": 10,
+    "jlpt": 4
   },
   {
     "id": "km-n4-歩",
@@ -3854,6 +4338,30 @@
     ],
     "strokeCount": 4,
     "jlpt": 2
+  },
+  {
+    "id": "km-n4-問",
+    "character": "問",
+    "meaningsPt": [
+      "pergunta",
+      "perguntar",
+      "problema"
+    ],
+    "meaningsEn": [
+      "question",
+      "ask",
+      "problem"
+    ],
+    "onReadings": [
+      "モン"
+    ],
+    "kunReadings": [
+      "と",
+      "と",
+      "とん"
+    ],
+    "strokeCount": 11,
+    "jlpt": 4
   },
   {
     "id": "km-n4-夜",
@@ -4131,6 +4639,26 @@
     "kunReadings": [
       "みどり"
     ],
+    "strokeCount": 14,
+    "jlpt": 2
+  },
+  {
+    "id": "km-n4-歴",
+    "character": "歴",
+    "meaningsPt": [
+      "história",
+      "decorrer do tempo"
+    ],
+    "meaningsEn": [
+      "curriculum",
+      "continuation",
+      "passage of time"
+    ],
+    "onReadings": [
+      "レキ",
+      "レッキ"
+    ],
+    "kunReadings": [],
     "strokeCount": 14,
     "jlpt": 2
   },

@@ -1,0 +1,167 @@
+{
+  "chapterId": "ch-08",
+  "pages": [
+    {
+      "id": "ch08-p01",
+      "file": "/kanji-master-n4/ch08/page-01.jpeg",
+      "bookPage": 176,
+      "sectionId": "ch-08-s01",
+      "titleJa": "8章-1 勉強",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch08-p02",
+      "file": "/kanji-master-n4/ch08/page-02.jpeg",
+      "bookPage": 177,
+      "sectionId": "ch-08-s01",
+      "titleJa": "8章-1 勉強",
+      "kind": "lesson",
+      "kanji": ["勉", "漢"]
+    },
+    {
+      "id": "ch08-p03",
+      "file": "/kanji-master-n4/ch08/page-03.jpeg",
+      "bookPage": 178,
+      "sectionId": "ch-08-s02",
+      "titleJa": "8章-1 勉強",
+      "kind": "lesson",
+      "kanji": ["宿", "題"]
+    },
+    {
+      "id": "ch08-p04",
+      "file": "/kanji-master-n4/ch08/page-04.jpeg",
+      "bookPage": 179,
+      "sectionId": "ch-08-s03",
+      "titleJa": "8章-1 勉強",
+      "kind": "lesson",
+      "kanji": ["質", "問"]
+    },
+    {
+      "id": "ch08-p05",
+      "file": "/kanji-master-n4/ch08/page-05.jpeg",
+      "bookPage": 180,
+      "sectionId": "ch-08-s04",
+      "titleJa": "8章-1 勉強",
+      "kind": "lesson",
+      "kanji": ["教", "室"]
+    },
+    {
+      "id": "ch08-p06",
+      "file": "/kanji-master-n4/ch08/page-06.jpeg",
+      "bookPage": 181,
+      "sectionId": "ch-08-s01",
+      "titleJa": "ふくしゅう 8-1",
+      "kind": "review",
+      "kanji": []
+    },
+    {
+      "id": "ch08-p07",
+      "file": "/kanji-master-n4/ch08/page-07.jpeg",
+      "bookPage": 182,
+      "sectionId": "ch-08-s05",
+      "titleJa": "8章-2 テスト",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch08-p08",
+      "file": "/kanji-master-n4/ch08/page-08.jpeg",
+      "bookPage": 183,
+      "sectionId": "ch-08-s05",
+      "titleJa": "8章-2 テスト",
+      "kind": "lesson",
+      "kanji": ["試", "験"]
+    },
+    {
+      "id": "ch08-p09",
+      "file": "/kanji-master-n4/ch08/page-09.jpeg",
+      "bookPage": 184,
+      "sectionId": "ch-08-s06",
+      "titleJa": "8章-2 テスト",
+      "kind": "lesson",
+      "kanji": ["答", "考"]
+    },
+    {
+      "id": "ch08-p10",
+      "file": "/kanji-master-n4/ch08/page-10.jpeg",
+      "bookPage": 185,
+      "sectionId": "ch-08-s07",
+      "titleJa": "8章-2 テスト",
+      "kind": "lesson",
+      "kanji": ["正", "丸"]
+    },
+    {
+      "id": "ch08-p11",
+      "file": "/kanji-master-n4/ch08/page-11.jpeg",
+      "bookPage": 186,
+      "sectionId": "ch-08-s08",
+      "titleJa": "8章-2 テスト",
+      "kind": "lesson",
+      "kanji": ["不", "同"]
+    },
+    {
+      "id": "ch08-p12",
+      "file": "/kanji-master-n4/ch08/page-12.jpeg",
+      "bookPage": 187,
+      "sectionId": "ch-08-s05",
+      "titleJa": "ふくしゅう 8-2",
+      "kind": "review",
+      "kanji": []
+    },
+    {
+      "id": "ch08-p13",
+      "file": "/kanji-master-n4/ch08/page-13.jpeg",
+      "bookPage": 188,
+      "sectionId": "ch-08-s09",
+      "titleJa": "8章-3 図書館",
+      "kind": "lesson",
+      "kanji": []
+    },
+    {
+      "id": "ch08-p14",
+      "file": "/kanji-master-n4/ch08/page-14.jpeg",
+      "bookPage": 189,
+      "sectionId": "ch-08-s09",
+      "titleJa": "8章-3 図書館",
+      "kind": "lesson",
+      "kanji": ["貸", "借"]
+    },
+    {
+      "id": "ch08-p15",
+      "file": "/kanji-master-n4/ch08/page-15.jpeg",
+      "bookPage": 190,
+      "sectionId": "ch-08-s10",
+      "titleJa": "8章-3 図書館",
+      "kind": "lesson",
+      "kanji": ["返", "冊"]
+    },
+    {
+      "id": "ch08-p16",
+      "file": "/kanji-master-n4/ch08/page-16.jpeg",
+      "bookPage": 191,
+      "sectionId": "ch-08-s11",
+      "titleJa": "8章-3 図書館",
+      "kind": "lesson",
+      "kanji": ["歴", "史"]
+    },
+    {
+      "id": "ch08-p17",
+      "file": "/kanji-master-n4/ch08/page-17.jpeg",
+      "bookPage": 192,
+      "sectionId": "ch-08-s12",
+      "titleJa": "8章-3 図書館",
+      "kind": "lesson",
+      "kanji": ["図"]
+    },
+    {
+      "id": "ch08-p18",
+      "file": "/kanji-master-n4/ch08/page-18.jpeg",
+      "bookPage": 193,
+      "sectionId": "ch-08-s09",
+      "titleJa": "ふくしゅう 8-3",
+      "kind": "review",
+      "kanji": []
+    }
+  ]
+}

@@ -544,6 +544,86 @@
       ]
     },
     {
+      "id": "ch-08",
+      "number": 8,
+      "titleJa": "学校",
+      "titlePt": "Capítulo 8 (livro: 学校)",
+      "sections": [
+        {
+          "id": "ch-08-s01",
+          "titleJa": "8-1 べんきょう",
+          "titlePt": "勉 · 漢",
+          "kanjiIds": ["km-n4-勉", "km-n4-漢"]
+        },
+        {
+          "id": "ch-08-s02",
+          "titleJa": "8-1 べんきょう",
+          "titlePt": "宿 · 題",
+          "kanjiIds": ["km-n4-宿", "km-n4-題"]
+        },
+        {
+          "id": "ch-08-s03",
+          "titleJa": "8-1 べんきょう",
+          "titlePt": "質 · 問",
+          "kanjiIds": ["km-n4-質", "km-n4-問"]
+        },
+        {
+          "id": "ch-08-s04",
+          "titleJa": "8-1 べんきょう",
+          "titlePt": "教 · 室",
+          "kanjiIds": ["km-n4-教", "km-n4-室"]
+        },
+        {
+          "id": "ch-08-s05",
+          "titleJa": "8-2 テスト",
+          "titlePt": "試 · 験",
+          "kanjiIds": ["km-n4-試", "km-n4-験"]
+        },
+        {
+          "id": "ch-08-s06",
+          "titleJa": "8-2 テスト",
+          "titlePt": "答 · 考",
+          "kanjiIds": ["km-n4-答", "km-n4-考"]
+        },
+        {
+          "id": "ch-08-s07",
+          "titleJa": "8-2 テスト",
+          "titlePt": "正 · 丸",
+          "kanjiIds": ["km-n4-正", "km-n4-丸"]
+        },
+        {
+          "id": "ch-08-s08",
+          "titleJa": "8-2 テスト",
+          "titlePt": "不 · 同",
+          "kanjiIds": ["km-n4-不", "km-n4-同"]
+        },
+        {
+          "id": "ch-08-s09",
+          "titleJa": "8-3 としょかん",
+          "titlePt": "貸 · 借",
+          "kanjiIds": ["km-n4-貸", "km-n4-借"]
+        },
+        {
+          "id": "ch-08-s10",
+          "titleJa": "8-3 としょかん",
+          "titlePt": "返 · 冊",
+          "kanjiIds": ["km-n4-返", "km-n4-冊"]
+        },
+        {
+          "id": "ch-08-s11",
+          "titleJa": "8-3 としょかん",
+          "titlePt": "歴 · 史",
+          "kanjiIds": ["km-n4-歴", "km-n4-史"]
+        },
+        {
+          "id": "ch-08-s12",
+          "titleJa": "8-3 としょかん",
+          "titlePt": "図",
+          "kanjiIds": ["km-n4-図"]
+        }
+      ]
+    },
+    {
       "id": "ch-09",
       "number": 9,
       "titleJa": "夏休み",
