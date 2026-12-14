@@ -4,7 +4,10 @@ import * as wanakana from "wanakana";
 import { getChapters, learnedThroughChapter } from "@/lib/curriculum";
 import { furiganaKanji, isKanji } from "@/lib/furigana";
 import {
+  buildFinalTest,
   buildTest,
+  FINAL_QUESTIONS_PER_SECTION,
+  FINAL_TEST_ID,
   getChapterTest,
   getRawChapterTests,
   getTestChapterIds,
@@ -50,6 +53,27 @@ describe("buildTest", () => {
 
   it("returns undefined for a chapter without a test", () => {
     expect(buildTest("ch-99")).toBeUndefined();
+  });
+});
+
+describe("buildFinalTest", () => {
+  it("draws twenty questions per section spread over every chapter test", () => {
+    const paper = buildFinalTest();
+    expect(paper.chapterId).toBe(FINAL_TEST_ID);
+    expect(paper.reading).toHaveLength(FINAL_QUESTIONS_PER_SECTION);
+    expect(paper.writing).toHaveLength(FINAL_QUESTIONS_PER_SECTION);
+    const chaptersUsed = new Set(paper.reading.map((q) => q.id.split("-")[1]));
+    expect(chaptersUsed.size).toBe(getTestChapterIds().length);
+    for (const prompt of paper.writing) {
+      expect(prompt.options).toHaveLength(4);
+      expect(prompt.options).toContain(prompt.question.answer);
+    }
+  });
+
+  it("shows kanji learned by the last chapter (勉強 no longer in kana)", () => {
+    const all = Array.from({ length: 30 }, (_, i) => buildFinalTest(() => (i * 0.033) % 1));
+    const sentences = all.flatMap((p) => p.reading.map((q) => q.sentence));
+    expect(sentences.every((s) => !s.includes("{"))).toBe(true);
   });
 });
 

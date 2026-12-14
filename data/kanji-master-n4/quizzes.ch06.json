@@ -1,0 +1,26 @@
+{
+  "chapterId": "ch-06",
+  "reading": [
+    {"id":"q-ch06-r01","sentence":"来週の 土よう日 サークルの メンバーで [集まって] パーティーを します。","answer":"あつまって","source":"book"},
+    {"id":"q-ch06-r02","sentence":"いろんな 人と [知り合い]に なれるよ。","answer":"しりあい","source":"book"},
+    {"id":"q-ch06-r03","sentence":"イケメン[歌手]も 来るんだよ。","answer":"かしゅ","source":"book"},
+    {"id":"q-ch06-r04","sentence":"この 人、[声]が すごく いいんだ。","answer":"こえ","source":"book"},
+    {"id":"q-ch06-r05","sentence":"[楽しみ]に して いてね。","answer":"たのしみ","source":"book"},
+    {"id":"q-ch06-r06","sentence":"7時に [名古屋駅]の 時計広場に 集合だよ。","answer":"なごやえき","source":"book"},
+    {"id":"q-ch06-r07","sentence":"名古屋駅の 時計広場に [集合]だよ。","answer":"しゅうごう","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch06-w01","sentence":"月よう日の 朝は [しんりがく]の じゅぎょうです。","answer":"心理学","distractors":["必理学","心里学","心理字"],"source":"book"},
+    {"id":"q-ch06-w02","sentence":"午後は [えいご]の クラスが あります。","answer":"英語","distractors":["映語","英話","央語"],"source":"book"},
+    {"id":"q-ch06-w03","sentence":"火よう日は 日本[ぶんか]ろんの じゅぎょうです。","answer":"文化","distractors":["文花","分化","文北"],"source":"book"},
+    {"id":"q-ch06-w04","sentence":"大学で 日本[ぶんがく]を 学んで います。","answer":"文学","distractors":["文字","分学","文覚"],"source":"book"},
+    {"id":"q-ch06-w05","sentence":"ゼミで 日本文化の [けんきゅう]を して います。","answer":"研究","distractors":["研空","砕究","研突"],"source":"book"},
+    {"id":"q-ch06-w06","sentence":"すみません。ちゅう[もん] いいですか。","answer":"文","distractors":["交","又","父"],"source":"book"},
+    {"id":"q-ch06-w07","sentence":"じゃ、しょう[ゆ]ラーメンを ください。","answer":"油","distractors":["由","抽","泊"],"source":"book"},
+    {"id":"q-ch06-w08","sentence":"[さら]うどんを 一つ ください。","answer":"皿","distractors":["血","盆","四"],"source":"book"},
+    {"id":"q-ch06-w09","sentence":"めんは [ふと]めんと 細めん、どちらに しますか。","answer":"太","distractors":["大","犬","丈"],"source":"book"},
+    {"id":"q-ch06-w10","sentence":"[ほそ]い ほうで おねがいします。","answer":"細","distractors":["紬","組","網"],"source":"book"},
+    {"id":"q-ch06-w11","sentence":"[あじ]つけたまごも 一つ ください。","answer":"味","distractors":["未","昧","咲"],"source":"book"},
+    {"id":"q-ch06-w12","sentence":"[むぎちゃ]は セルフサービスです。","answer":"麦茶","distractors":["麦荼","表茶","支茶"],"source":"book"}
+  ]
+}

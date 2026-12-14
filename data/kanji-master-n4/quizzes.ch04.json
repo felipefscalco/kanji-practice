@@ -1,0 +1,26 @@
+{
+  "chapterId": "ch-04",
+  "reading": [
+    {"id":"q-ch04-r01","sentence":"今月の [特]しゅうは 今 ちゅうもくの 会社です。","answer":"とく","source":"book"},
+    {"id":"q-ch04-r02","sentence":"今 ちゅうもくの [会社]を しょうかいします。","answer":"かいしゃ","source":"book"},
+    {"id":"q-ch04-r03","sentence":"二人の ミニえいがを [作って] います。","answer":"つくって","source":"book"},
+    {"id":"q-ch04-r04","sentence":"1986年に すず木[夫妻]が ドレスの 工場を 始めました。","answer":"ふさい","source":"book"},
+    {"id":"q-ch04-r05","sentence":"すず木夫妻が ドレスの [工場]を スタートしました。","answer":"こうじょう","source":"book"},
+    {"id":"q-ch04-r06","sentence":"2017年に プロデュースの 会社を [始めて]、その後 有名に なりました。","answer":"はじめて","source":"book"},
+    {"id":"q-ch04-r07","sentence":"その後 [有名]に なりました。","answer":"ゆうめい","source":"book"},
+    {"id":"q-ch04-r08","sentence":"今 [働いて] いる スタッフは 50人です。","answer":"はたらいて","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch04-w01","sentence":"ビールや 車を 作る ところは [こうじょう]です。","answer":"工場","distractors":["工揚","工湯","功場"],"source":"book"},
+    {"id":"q-ch04-w02","sentence":"さんぽや スポーツが できる ところは [こうえん]です。","answer":"公園","distractors":["公円","工園","公遠"],"source":"book"},
+    {"id":"q-ch04-w03","sentence":"えを かくのが しごとの 人は [がか]です。","answer":"画家","distractors":["画屋","面家","画宗"],"source":"book"},
+    {"id":"q-ch04-w04","sentence":"大きい がめんで [えいが]を 見ます。","answer":"映画","distractors":["晩画","英画","映面"],"source":"book"},
+    {"id":"q-ch04-w05","sentence":"フランスや イタリアの [りょうり]を 作ります。","answer":"料理","distractors":["料利","科理","料里"],"source":"book"},
+    {"id":"q-ch04-w06","sentence":"物{語|がたり}の 中{心|しん}に なる 人は [しゅじんこう]です。","answer":"主人公","distractors":["主人工","王人公","住人公"],"source":"book"},
+    {"id":"q-ch04-w07","sentence":"この 日は [つま]と 私の けっこんきねん日です。","answer":"妻","distractors":["凄","要","委"],"source":"book"},
+    {"id":"q-ch04-w08","sentence":"[しゅう]まつは かならず 車に {乗|の}って 出かけます。","answer":"週","distractors":["周","遇","過"],"source":"book"},
+    {"id":"q-ch04-w09","sentence":"[とく]べつコースは いかがですか。","answer":"特","distractors":["持","待","侍"],"source":"book"},
+    {"id":"q-ch04-w10","sentence":"近所の [こうえん]で よく イベントを やって います。","answer":"公園","distractors":["工園","公薗","公円"],"source":"book"},
+    {"id":"q-ch04-w11","sentence":"びじゅつ[かん]で 好きな えを 見ました。","answer":"館","distractors":["飲","官","管"],"source":"book"}
+  ]
+}

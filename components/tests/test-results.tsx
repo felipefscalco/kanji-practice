@@ -5,19 +5,23 @@ import { cx } from "@/components/ui/cx";
 import { CheckIcon, CloseIcon } from "@/components/ui/icons";
 import type { TestAnswers, TestPaper, TestResult } from "@/lib/tests";
 
-/** Score out of 100 and every question with the learner's answer next to the right one. */
+/** Score (out of 100, or 200 for the final) and every question with the learner's answer next to the right one. */
 export function TestResults({
   paper,
   answers,
   result,
   onRetake,
   onExit,
+  retakeLabel = "Refazer com novas questões",
+  exitLabel = "Voltar aos testes",
 }: {
   paper: TestPaper;
   answers: TestAnswers;
   result: TestResult;
   onRetake: () => void;
   onExit: () => void;
+  retakeLabel?: string;
+  exitLabel?: string;
 }) {
   const readingOk = result.reading.filter(Boolean).length;
   const writingOk = result.writing.filter(Boolean).length;
@@ -30,17 +34,21 @@ export function TestResults({
           <span lang="ja" className="font-jp text-xl text-text-2">
             てん
           </span>
-          <span className="sr-only">de {result.maxScore}</span>
+          {result.maxScore === 100 ? (
+            <span className="sr-only">de {result.maxScore}</span>
+          ) : (
+            <span className="text-xl text-text-3 tabular-nums">/ {result.maxScore}</span>
+          )}
         </p>
         <p className="m-0 text-text-2">
           Leitura {readingOk}/{result.reading.length} · Escrita {writingOk}/{result.writing.length}
         </p>
         <div className="mt-3 grid w-full gap-2.5 sm:flex sm:w-auto">
           <Button variant="primary" onClick={onRetake}>
-            Refazer com novas questões
+            {retakeLabel}
           </Button>
           <Button variant="ghost" onClick={onExit}>
-            Voltar aos testes
+            {exitLabel}
           </Button>
         </div>
       </div>

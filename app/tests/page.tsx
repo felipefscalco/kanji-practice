@@ -8,7 +8,10 @@ import { TestResults } from "@/components/tests/test-results";
 import { Button } from "@/components/ui/button";
 import { chapterTitle, getChapterById } from "@/lib/curriculum";
 import {
+  buildFinalTest,
   buildTest,
+  FINAL_QUESTIONS_PER_SECTION,
+  FINAL_TEST_ID,
   getChapterTest,
   getTestChapterIds,
   gradeTest,
@@ -27,7 +30,7 @@ export default function TestsPage() {
 
   // The paper is drawn on click, so the random order never runs during prerender.
   function start(chapterId: string) {
-    const paper = buildTest(chapterId);
+    const paper = chapterId === FINAL_TEST_ID ? buildFinalTest() : buildTest(chapterId);
     if (!paper) {
       return;
     }
@@ -41,12 +44,19 @@ export default function TestsPage() {
   }
 
   const chapter = view.kind === "pick" ? undefined : getChapterById(view.paper.chapterId);
+  const isFinal = view.kind !== "pick" && view.paper.chapterId === FINAL_TEST_ID;
+  const chapterIds = getTestChapterIds();
+  const firstChapter = getChapterById(chapterIds[0]);
+  const lastChapter = getChapterById(chapterIds[chapterIds.length - 1]);
+  const finalRange = `${firstChapter?.number}〜${lastChapter?.number}章`;
 
   return (
     <AppShell className="gap-5 sm:gap-7">
       <div className="flex flex-col gap-1.5">
         <h1 className="m-0 text-[26px] font-bold tracking-[-0.02em] sm:text-[34px]">
-          {chapter ? (
+          {isFinal ? (
+            <span lang="ja">{finalRange} まとめテスト</span>
+          ) : chapter ? (
             <span lang="ja">{chapterTitle(chapter)} アチーブメントテスト</span>
           ) : (
             "Testes"
@@ -62,8 +72,25 @@ export default function TestsPage() {
       </div>
 
       {view.kind === "pick" ? (
+        <section className="flex flex-col gap-4 rounded-[18px] border border-shu/40 bg-surface-1 p-5">
+          <div className="flex flex-col gap-1">
+            <h2 lang="ja" className="m-0 text-xl font-bold">
+              {finalRange} まとめテスト
+            </h2>
+            <p className="m-0 text-sm text-text-2">
+              Teste final: {FINAL_QUESTIONS_PER_SECTION} leituras e {FINAL_QUESTIONS_PER_SECTION} escritas, misturando
+              todos os capítulos.
+            </p>
+          </div>
+          <Button variant="primary" onClick={() => start(FINAL_TEST_ID)}>
+            Começar teste final
+          </Button>
+        </section>
+      ) : null}
+
+      {view.kind === "pick" ? (
         <div className="grid gap-3 sm:grid-cols-2">
-          {getTestChapterIds().map((id) => {
+          {chapterIds.map((id) => {
             const c = getChapterById(id);
             const file = getChapterTest(id);
             if (!c || !file) {

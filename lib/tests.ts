@@ -4,11 +4,16 @@ import testsCh04 from "@/data/kanji-master-n4/tests.ch04.json";
 import testsCh05 from "@/data/kanji-master-n4/tests.ch05.json";
 import testsCh06 from "@/data/kanji-master-n4/tests.ch06.json";
 import testsCh07 from "@/data/kanji-master-n4/tests.ch07.json";
+import testsCh08 from "@/data/kanji-master-n4/tests.ch08.json";
+import testsCh09 from "@/data/kanji-master-n4/tests.ch09.json";
 import { learnedThroughChapter } from "@/lib/curriculum";
 import { renderFurigana } from "@/lib/furigana";
 
-/** "class" = transcribed from a real class test; "generated" = written by scripts/generate-tests.ts. */
-export type TestSource = "class" | "generated";
+/**
+ * "class" = transcribed from a real class test; "book" = from a chapter クイズ in the book
+ * (those live in quizzes.chXX.json, see lib/quizzes.ts); "generated" = written by scripts/generate-tests.ts.
+ */
+export type TestSource = "class" | "book" | "generated";
 
 /** Sentences mark the underlined part with brackets: "休みの日は よく [映画]を 見に 行きます。" */
 export interface ReadingQuestion {
@@ -44,7 +49,7 @@ export const POINTS_PER_QUESTION = 5;
  * Kanji not learned by the end of the chapter carry their reading ("{店|みせ}") and are
  * shown in kana, like the book; once a later book chapter teaches them they show as kanji.
  */
-function renderChapterTest(file: ChapterTestFile): ChapterTestFile {
+export function renderChapterTest(file: ChapterTestFile): ChapterTestFile {
   const learned = learnedThroughChapter(file.chapterId);
   const render = (text: string) => renderFurigana(text, learned);
   return {
@@ -59,7 +64,7 @@ function renderChapterTest(file: ChapterTestFile): ChapterTestFile {
   };
 }
 
-const rawFiles = [testsCh04, testsCh05, testsCh06, testsCh07] as ChapterTestFile[];
+const rawFiles = [testsCh04, testsCh05, testsCh06, testsCh07, testsCh08, testsCh09] as ChapterTestFile[];
 const files = rawFiles.map(renderChapterTest);
 
 /** Test data as stored, with reading markup. */
@@ -101,13 +106,60 @@ export interface TestPaper {
   writing: WritingPrompt[];
 }
 
-function shuffle<T>(items: T[], random: () => number): T[] {
+export function shuffle<T>(items: T[], random: () => number): T[] {
   const out = [...items];
   for (let i = out.length - 1; i > 0; i--) {
     const j = Math.floor(random() * (i + 1));
     [out[i], out[j]] = [out[j], out[i]];
   }
   return out;
+}
+
+/** Id of the paper that mixes every chapter test, like the course's final まとめテスト. */
+export const FINAL_TEST_ID = "final";
+/** The final paper is twice as long as a chapter test. */
+export const FINAL_QUESTIONS_PER_SECTION = QUESTIONS_PER_SECTION * 2;
+
+/** Round-robin over shuffled per-chapter pools, so every chapter gets about the same share. */
+function spread<T>(pools: T[][], count: number, random: () => number): T[] {
+  const queues = pools.map((pool) => shuffle(pool, random));
+  const out: T[] = [];
+  while (out.length < count && queues.some((q) => q.length > 0)) {
+    for (const queue of queues) {
+      const next = queue.shift();
+      if (next !== undefined && out.length < count) {
+        out.push(next);
+      }
+    }
+  }
+  return shuffle(out, random);
+}
+
+/**
+ * A final paper drawing from every chapter test. Questions are rendered with everything
+ * learned by the last chapter, since the final comes after all of them.
+ */
+export function buildFinalTest(random: () => number = Math.random): TestPaper {
+  const lastChapterId = rawFiles[rawFiles.length - 1].chapterId;
+  const learned = learnedThroughChapter(lastChapterId);
+  const render = (text: string) => renderFurigana(text, learned);
+  const reading = rawFiles.map((f) => f.reading.map((q) => ({ ...q, sentence: render(q.sentence) })));
+  const writing = rawFiles.map((f) =>
+    f.writing.map((q) => ({
+      ...q,
+      sentence: render(q.sentence),
+      answer: render(q.answer),
+      distractors: q.distractors.map(render),
+    })),
+  );
+  return {
+    chapterId: FINAL_TEST_ID,
+    reading: spread(reading, FINAL_QUESTIONS_PER_SECTION, random),
+    writing: spread(writing, FINAL_QUESTIONS_PER_SECTION, random).map((question) => ({
+      question,
+      options: shuffle([question.answer, ...question.distractors], random),
+    })),
+  };
 }
 
 /** A fresh paper: up to 10 random questions per section, options shuffled. */

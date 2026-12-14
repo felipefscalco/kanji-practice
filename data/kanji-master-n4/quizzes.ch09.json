@@ -1,0 +1,25 @@
+{
+  "chapterId": "ch-09",
+  "reading": [
+    {"id":"q-ch09-r01","sentence":"[運動]公園で テニスを します。","answer":"うんどう","source":"book"},
+    {"id":"q-ch09-r02","sentence":"[自然]が 多い ところです。","answer":"しぜん","source":"book"},
+    {"id":"q-ch09-r03","sentence":"公園に 大きな [池]が あります。","answer":"いけ","source":"book"},
+    {"id":"q-ch09-r04","sentence":"[歩道]を 歩きましょう。","answer":"ほどう","source":"book"},
+    {"id":"q-ch09-r05","sentence":"[自てん車]に 乗って 行きます。","answer":"じてんしゃ","source":"book"},
+    {"id":"q-ch09-r06","sentence":"毎朝 [走る] ことに して います。","answer":"はしる","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch09-w01","sentence":"ふる[さと]の 山が 見えます。","answer":"里","distractors":["理","黒","重"],"source":"book"},
+    {"id":"q-ch09-w02","sentence":"[のはら]で あそびました。","answer":"野原","distractors":["野源","予原","野厚"],"source":"book"},
+    {"id":"q-ch09-w03","sentence":"公園を [はし]りました。","answer":"走","distractors":["起","徒","赴"],"source":"book"},
+    {"id":"q-ch09-w04","sentence":"プールで [およ]ぎます。","answer":"泳","distractors":["永","詠","氷"],"source":"book"},
+    {"id":"q-ch09-w05","sentence":"[うま]に 乗りました。","answer":"馬","distractors":["鳥","駅","焉"],"source":"book"},
+    {"id":"q-ch09-w06","sentence":"鳥が [な]いて います。","answer":"鳴","distractors":["鳥","嗚","明"],"source":"book"},
+    {"id":"q-ch09-w07","sentence":"[とり]が 空を とんで います。","answer":"鳥","distractors":["烏","島","馬"],"source":"book"},
+    {"id":"q-ch09-w08","sentence":"[みずうみ]で ボートに 乗りました。","answer":"湖","distractors":["胡","潮","滞"],"source":"book"},
+    {"id":"q-ch09-w09","sentence":"毎日 [れんしゅう]します。","answer":"練習","distractors":["錬習","練羽","連習"],"source":"book"},
+    {"id":"q-ch09-w10","sentence":"体を [うご]かして ください。","answer":"動かして","distractors":["働かして","勤かして","重かして"],"source":"book"},
+    {"id":"q-ch09-w11","sentence":"[や]きゅう部に 入って います。","answer":"野","distractors":["理","里","予"],"source":"book"},
+    {"id":"q-ch09-w12","sentence":"[かい]外旅行に 行きたいです。","answer":"海","distractors":["悔","毎","梅"],"source":"book"}
+  ]
+}

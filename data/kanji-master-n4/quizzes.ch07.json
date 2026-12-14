@@ -1,0 +1,23 @@
+{
+  "chapterId": "ch-07",
+  "reading": [
+    {"id":"q-ch07-r01","sentence":"[青春]の 思い出です。","answer":"せいしゅん","source":"book"},
+    {"id":"q-ch07-r02","sentence":"いつか [世界]を 旅行したいです。","answer":"せかい","source":"book"},
+    {"id":"q-ch07-r03","sentence":"九月の [秋分の日]は 休みです。","answer":"しゅうぶんのひ","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch07-w01","sentence":"{海|うみ}で およいだり すなで あそんだり するのは [なつ]です。","answer":"夏","distractors":["春","秋","冬"],"source":"book"},
+    {"id":"q-ch07-w02","sentence":"お花見を するのは [はる]です。","answer":"春","distractors":["夏","秋","冬"],"source":"book"},
+    {"id":"q-ch07-w03","sentence":"お{正|しょう}月は [ふゆ]です。","answer":"冬","distractors":["春","夏","秋"],"source":"book"},
+    {"id":"q-ch07-w04","sentence":"入学{式|しき}が あるのは [はる]です。","answer":"春","distractors":["夏","秋","冬"],"source":"book"},
+    {"id":"q-ch07-w05","sentence":"こたつに 入るのは [ふゆ]です。","answer":"冬","distractors":["春","夏","秋"],"source":"book"},
+    {"id":"q-ch07-w06","sentence":"すいかわりを するのは [なつ]です。","answer":"夏","distractors":["春","秋","冬"],"source":"book"},
+    {"id":"q-ch07-w07","sentence":"くりひろいを するのは [あき]です。","answer":"秋","distractors":["春","夏","冬"],"source":"book"},
+    {"id":"q-ch07-w08","sentence":"ひなまつりが あるのは [はる]です。","answer":"春","distractors":["夏","秋","冬"],"source":"book"},
+    {"id":"q-ch07-w09","sentence":"[はる]に なると さくらが さきます。","answer":"春","distractors":["奏","泰","椿"],"source":"book"},
+    {"id":"q-ch07-w10","sentence":"[ふね]に 乗って 北かい道へ 行きました。","answer":"船","distractors":["般","航","沿"],"source":"book"},
+    {"id":"q-ch07-w11","sentence":"きれいな けしきを しゃしんに [うつ]しました。","answer":"写","distractors":["与","字","軍"],"source":"book"},
+    {"id":"q-ch07-w12","sentence":"きのうは 風が [つよ]かったです。","answer":"強","distractors":["弘","引","張"],"source":"book"},
+    {"id":"q-ch07-w13","sentence":"[なつ]休みに {海|うみ}へ 行きました。","answer":"夏","distractors":["憂","夋","愛"],"source":"book"}
+  ]
+}

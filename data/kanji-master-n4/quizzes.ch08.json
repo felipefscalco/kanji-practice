@@ -1,0 +1,30 @@
+{
+  "chapterId": "ch-08",
+  "reading": [
+    {"id":"q-ch08-r01","sentence":"あしたは 漢字の [試験]が あります。","answer":"しけん","source":"book"},
+    {"id":"q-ch08-r02","sentence":"[かい答よう紙]に 名前を 書いて ください。","answer":"かいとうようし","source":"book"},
+    {"id":"q-ch08-r03","sentence":"[じゅ験番号]も 書いて ください。","answer":"じゅけんばんごう","source":"book"},
+    {"id":"q-ch08-r04","sentence":"[正しい] ものを えらんで ください。","answer":"ただしい","source":"book"},
+    {"id":"q-ch08-r05","sentence":"[答え]は ひらがなで 書いて ください。","answer":"こたえ","source":"book"},
+    {"id":"q-ch08-r06","sentence":"正しい ものに [丸]を つけて ください。","answer":"まる","source":"book"},
+    {"id":"q-ch08-r07","sentence":"[質問]が ある 人は 手を あげて ください。","answer":"しつもん","source":"book"},
+    {"id":"q-ch08-r08","sentence":"[問題]は {全部|ぜんぶ}で 十もん あります。","answer":"もんだい","source":"book"},
+    {"id":"q-ch08-r09","sentence":"[同じ] 答えは 二{回|かい} 書けません。","answer":"おなじ","source":"book"},
+    {"id":"q-ch08-r10","sentence":"[漢字]で 書いて ください。","answer":"かんじ","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch08-w01","sentence":"日本語がっ[こう]に {通|かよ}って います。","answer":"校","distractors":["高","考","工"],"source":"book"},
+    {"id":"q-ch08-w02","sentence":"[きょう]室で 勉強します。","answer":"教","distractors":["孝","数","考"],"source":"book"},
+    {"id":"q-ch08-w03","sentence":"教[しつ]に 入ります。","answer":"室","distractors":["至","屋","窒"],"source":"book"},
+    {"id":"q-ch08-w04","sentence":"毎日 [かん]字を 勉強します。","answer":"漢","distractors":["嘆","難","漠"],"source":"book"},
+    {"id":"q-ch08-w05","sentence":"毎日 [べん]強して います。","answer":"勉","distractors":["免","晩","勤"],"source":"book"},
+    {"id":"q-ch08-w06","sentence":"[おな]じ クラスの 友だちです。","answer":"同","distractors":["円","回","向"],"source":"book"},
+    {"id":"q-ch08-w07","sentence":"学[れき]は 大学そつぎょうです。","answer":"歴","distractors":["暦","厘","歳"],"source":"book"},
+    {"id":"q-ch08-w08","sentence":"ちん[たい]マンションに {住|す}んで います。","answer":"貸","distractors":["賃","貨","代"],"source":"book"},
+    {"id":"q-ch08-w09","sentence":"[きょうしつ]で 食べないで ください。","answer":"教室","distractors":["孝室","教屋","数室"],"source":"book"},
+    {"id":"q-ch08-w10","sentence":"[しゅくだい]を {忘|わす}れないで ください。","answer":"宿題","distractors":["宿頭","縮題","宿類"],"source":"book"},
+    {"id":"q-ch08-w11","sentence":"わからない ことは 先生に [しつもん]して ください。","answer":"質問","distractors":["質門","賀問","質間"],"source":"book"},
+    {"id":"q-ch08-w12","sentence":"本は 一人 三冊まで [か]りられます。","answer":"借りられます","distractors":["貸りられます","措りられます","昔りられます"],"source":"book"},
+    {"id":"q-ch08-w13","sentence":"[しけん]中は 話さないで ください。","answer":"試験","distractors":["試検","式験","試険"],"source":"book"}
+  ]
+}

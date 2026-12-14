@@ -1,0 +1,22 @@
+{
+  "chapterId": "ch-05",
+  "reading": [
+    {"id":"q-ch05-r01","sentence":"では、[内科]へ どうぞ。","answer":"ないか","source":"book"},
+    {"id":"q-ch05-r02","sentence":"はじめて こちらの [病院]に 来ました。","answer":"びょういん","source":"book"},
+    {"id":"q-ch05-r03","sentence":"こちらの [待ち合い]しつで 少し お待ちください。","answer":"まちあい","source":"book"},
+    {"id":"q-ch05-r04","sentence":"本日の しんさつの [会計]は 千五百円です。","answer":"かいけい","source":"book"},
+    {"id":"q-ch05-r05","sentence":"[薬]の うけとりは あちらです。","answer":"くすり","source":"book"}
+  ],
+  "writing": [
+    {"id":"q-ch05-w01","sentence":"りんごや ポストの 色は [あか]です。","answer":"赤","distractors":["亦","赦","恋"],"source":"book"},
+    {"id":"q-ch05-w02","sentence":"バナナや レモンの 色は [きいろ]です。","answer":"黄色","distractors":["横色","黄邑","寅色"],"source":"book"},
+    {"id":"q-ch05-w03","sentence":"しんごうの 色は 赤・[き]・青です。","answer":"黄","distractors":["横","寅","演"],"source":"book"},
+    {"id":"q-ch05-w04","sentence":"お[ま]ちの お客様は ホームの 内がわに お下がりください。","answer":"待","distractors":["持","特","侍"],"source":"book"},
+    {"id":"q-ch05-w05","sentence":"2番せんの 電車は この [えき]には 止まりません。","answer":"駅","distractors":["駆","訳","馬"],"source":"book"},
+    {"id":"q-ch05-w06","sentence":"この 駅には [と]まりません。","answer":"止","distractors":["正","上","企"],"source":"book"},
+    {"id":"q-ch05-w07","sentence":"お[お]りに なる お客様は 足元に お気を つけください。","answer":"降","distractors":["隆","峰","陸"],"source":"book"},
+    {"id":"q-ch05-w08","sentence":"ドアが [し]まります。","answer":"閉","distractors":["開","閑","問"],"source":"book"},
+    {"id":"q-ch05-w09","sentence":"かけこみ [じょう]車は おやめください。","answer":"乗","distractors":["垂","来","東"],"source":"book"},
+    {"id":"q-ch05-w10","sentence":"1900年に 作られた [とけいだい]が 町の シンボルです。","answer":"時計台","distractors":["時計合","持計台","時針台"],"source":"book"}
+  ]
+}
